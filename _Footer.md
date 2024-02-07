@@ -1,0 +1,1 @@
+Kaozhmik is a Fps/Parkour game where you need to avoid monsters and traps
